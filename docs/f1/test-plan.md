@@ -73,7 +73,7 @@ Activity log rows are created by hand in the activity_log collection, with parke
 |---|---|---|
 | Sat, Dec 12 | Set up app and Firebase; write requirements; design test cases and traceability | Running app, REQ list, test cases |
 | Sun, Dec 13 | Execute all test cases; screenshots; log bugs; compile PDF; commit and tag f1; submit on Canvas | Results, bug list, submitted PDF |
-| Mon, Dec 14, 1:00 - 3:30 PM | Defense, 15 minutes per subteam | Walk-through, two justified tests, questions |
+| Mon, Dec 14, 1:30 - 2:00 PM | Defense, 15 minutes per subteam | Walk-through, two justified tests, questions |
 
 ## 1.7 Entry and Exit Criteria
 
